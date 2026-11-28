@@ -1,0 +1,6 @@
+{
+  "name": "NEXORA 3D — Futuristic Electronics Store",
+  "description": "Next-generation global electronics store featuring interactive 3D hardware showcases, precision audio, smart home devices, and global dropshipping fulfillment.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
